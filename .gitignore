@@ -1,0 +1,150 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Environment Variables
+.env
+
+# Docker
+docker-compose.override.yml
+
+# Logs
+logs/
+*.log
+
+# Test files
+test_*.py
+*_test.py
+tests/
+pytest.ini
+run_tests.py
+
+# Development documentation
+*_STATUS.md
+*_FIX.md
+*_EXPLANATION.md
+*_REPORT.md
+*_CHECKLIST.md
+*_FLOW.md
+HOW_IT_WORKS.md
+WHAT_CAN_IT_DO.md
+WHO_PUBLISHED_FIRST.md
+WHY_DOCKER.md
+WORKER_FIXED*.md
+
+# PowerShell test scripts
+test-*.ps1
+start-*.ps1
+rebuild_*.ps1
+
+# Temporary files
+celerybeat-schedule
+*.tmp
+*.temp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Notebooks
+notebooks/
+*.ipynb_checkpoints/
+
+# Data
+data/
+temp_data/
+stock_data/
+
+# ML artifacts (generated; safe to ignore)
+# App models outputs
+app/ml/models/backtests/
+app/ml/models/backtest_results/
+app/ml/models/checkpoints/
+app/ml/models/champions/
+app/ml/models/**/*.pth
+app/ml/models/**/*.pt
+app/ml/models/**/*.keras
+app/ml/models/**/*.h5
+app/ml/models/**/*.onnx
+app/ml/models/**/*.joblib
+app/ml/models/**/*.pkl
+app/ml/models/**/*.bin
+app/ml/models/**/*.ckpt
+app/ml/models/**/*_history.csv
+app/ml/models/run_*_summary_*.json
+
+# Top-level ML outputs (legacy paths)
+ml/logs/
+ml/models/**/*.pth
+ml/models/**/*.pt
+ml/models/**/*.keras
+ml/models/**/*.h5
+ml/models/**/*.onnx
+ml/models/**/*.joblib
+ml/models/**/*.pkl
+ml/models/**/*.bin
+ml/models/**/*.ckpt
+ml/models/**/*_history.csv
+
+# Additional logs inside app
+app/logs/
+
+# RL training artifacts and logs
+rl/models/
+rl/tb/
+rl/evaluation/*_report*.json
+rl/evaluation/*_trace*.json
+rl/**/*.zip
+
+# Reports and snapshots
+reports/
+snapshots/
+
+# Misc large artifacts
+*.parquet
+*.feather
+*.xz
+*.lz4
+*.zst
+*.npz
+*.npy
+
+# Do not track local scripts outputs
+scripts/*.log
+scripts/*.out
+scripts/*.tmp
+
+# IBKR local stack (ignore local generated content)
+IBKR/frontend/node_modules/
+IBKR/csharp_bridge/
+IBKR/python_adapter/.venv/
+IBKR/python_adapter/venv/
